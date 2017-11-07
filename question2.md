@@ -1,16 +1,17 @@
 > question2 ：
  rotate an array of n elements to the right by k steps
  
- For example, with n = 7 and k = 3, the array [1,2,3,4,5,6,7] is rotated to [5,6,7,1,2,3,4]
+> For example, with n = 7 and k = 3, the array [1,2,3,4,5,6,7] is rotated to [5,6,7,1,2,3,4]
 
 
 
 
 code : 
+
 Time complexity: O(n). Space complexity: O(n).
-    class Solution 
-    {
-    public:
+     class Solution 
+     {
+     public:
         void rotate(int nums[], int n, int k) 
         {
             if ((n == 0) || (k <= 0))
@@ -31,14 +32,14 @@ Time complexity: O(n). Space complexity: O(n).
                 nums[(i + k)%n] = numsCopy[i];
             }
         }
-    };
+     };
 
 
 
 Time complexity: O(n). Space complexity: O(1).
-    class Solution 
-    {
-    public:
+     class Solution 
+     {
+     public:
         void rotate(int nums[], int n, int k) 
         {
             if ((n == 0) || (k <= 0))
@@ -72,5 +73,5 @@ Time complexity: O(n). Space complexity: O(1).
                 numToBeRotated = nums[curr];
             }
         }
-    };
+     };
     
